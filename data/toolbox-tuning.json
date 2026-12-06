@@ -1,0 +1,11 @@
+{
+  "_about": "tool_configs applied to the storeops MCP entry in toolbox version C. Keys are tool names exactly as the MCP server lists them. pin = always listed to the model. additional_search_text = extra keywords for tool_search ranking only, never shown to the model.",
+  "tool_configs": {
+    "get_order_status": { "pin": true },
+    "reverse_payment": { "additional_search_text": "refund money back reimburse double charge charged twice overcharge" },
+    "report_missing_parcel": { "additional_search_text": "never arrived not received lost stolen missing package delivered but nothing came" },
+    "hold_at_pickup_point": { "additional_search_text": "parcel locker pickup point collect myself box" },
+    "unsubscribe_member_emails": { "additional_search_text": "stop newsletter unsubscribe mailing marketing emails" },
+    "add_order_note": { "additional_search_text": "courier instruction doorbell delivery note gift message" }
+  }
+}

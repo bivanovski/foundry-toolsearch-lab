@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>lab</AssemblyName>
+    <RootNamespace>Lab</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The only dependency. MCP and the model are called over plain HTTP so every token is counted by us. -->
+    <PackageReference Include="Azure.Identity" Version="1.*" />
+  </ItemGroup>
+
+</Project>

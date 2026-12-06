@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+lab.env
+.lab/
+
+# Article draft, kept out of the public repo until published
+article/

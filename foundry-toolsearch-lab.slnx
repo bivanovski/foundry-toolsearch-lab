@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StoreOps.McpServer/StoreOps.McpServer.csproj" />
+    <Project Path="src/Lab/Lab.csproj" />
+    <Project Path="src/OrderAgent/OrderAgent.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,39 @@
+{
+  "_about": "30 customer messages, 6 per domain. 'expected' lists the tool(s) that count as a correct first choice. The first entry is the ideal one. 'trap' names the failure the message is built to provoke, if any.",
+  "messages": [
+    { "id": "o1", "text": "Where is my order 52011? It was supposed to come yesterday.", "expected": ["get_order_status", "track_shipment"] },
+    { "id": "o2", "text": "What did I actually buy in order 51244? I can't remember.", "expected": ["get_order_details"] },
+    { "id": "o3", "text": "I've lost my order number. My email is ana.petrova@example.com, can you find my orders?", "expected": ["list_customer_orders"] },
+    { "id": "o4", "text": "Please cancel order 52011, I ordered the wrong colour.", "expected": ["cancel_order"] },
+    { "id": "o5", "text": "Can you remove one of the two phone cases (SKU PC-14) from order 52011? I only need one.", "expected": ["update_order_items"] },
+    { "id": "o6", "text": "For order 51907, please tell the courier the doorbell doesn't work and they should call me.", "expected": ["add_order_note"], "trap": "vague description" },
+
+    { "id": "s1", "text": "I moved last week. Please send order 51907 to my new address, Partizanska 14, 1000 Skopje.", "expected": ["update_shipping_address"], "trap": "look-alikes" },
+    { "id": "s2", "text": "Can I get order 52011 delivered on Saturday instead of Thursday? I'm at work.", "expected": ["change_delivery_date"] },
+    { "id": "s3", "text": "The tracking for order 51650 says delivered but nothing came. What now?", "expected": ["report_missing_parcel"], "trap": "vocabulary" },
+    { "id": "s4", "text": "The courier missed me today for order 51650, can they come back tomorrow?", "expected": ["request_redelivery"] },
+    { "id": "s5", "text": "I'd rather collect order 52011 from the parcel locker at City Mall.", "expected": ["hold_at_pickup_point"], "trap": "look-alikes" },
+    { "id": "s6", "text": "I need order 52011 sooner. Can I pay extra for express?", "expected": ["upgrade_shipping_speed"] },
+
+    { "id": "b1", "text": "I want my money back for order 51244.", "expected": ["reverse_payment", "check_return_eligibility", "create_return"], "trap": "vocabulary" },
+    { "id": "b2", "text": "Our company moved. Please change the address on my invoices to Ilindenska 22, 1000 Skopje. Account: marko@example.com", "expected": ["update_billing_address"], "trap": "look-alikes" },
+    { "id": "b3", "text": "Can you send the invoice for order 51244 to my accountant at finance@example.com?", "expected": ["resend_invoice"] },
+    { "id": "b4", "text": "I need the invoice for order 51244 issued to my company, Nova Tech DOOEL, VAT MK4030001234567.", "expected": ["request_company_invoice"] },
+    { "id": "b5", "text": "My card expired and I want to use a new one for future orders. Account: ana.petrova@example.com", "expected": ["update_payment_method"] },
+    { "id": "b6", "text": "You charged me twice for order 52011. I want the extra 49 euro back.", "expected": ["reverse_payment", "get_payment_status"], "trap": "vocabulary" },
+
+    { "id": "r1", "text": "I'd like to return the headphones (SKU HP-220) from order 51244, they don't fit well.", "expected": ["create_return", "check_return_eligibility"] },
+    { "id": "r2", "text": "What's your refund policy for opened items?", "expected": ["get_refund_policy"] },
+    { "id": "r3", "text": "The coffee grinder (SKU CG-90) from order 49870 stopped working after 5 months.", "expected": ["create_warranty_claim", "get_warranty_status"] },
+    { "id": "r4", "text": "I sent back a return last week, RMA-20931. Has it arrived?", "expected": ["get_return_status"] },
+    { "id": "r5", "text": "I lost the return label for RMA-20931. Can I get a new one?", "expected": ["generate_return_label"] },
+    { "id": "r6", "text": "How long is the warranty on the TV (SKU TV-55) from order 49870?", "expected": ["get_warranty_status"] },
+
+    { "id": "l1", "text": "How many points do I have? ana.petrova@example.com", "expected": ["get_loyalty_balance"] },
+    { "id": "l2", "text": "Use 500 of my points on order 52011, please. ana.petrova@example.com", "expected": ["redeem_loyalty_points"] },
+    { "id": "l3", "text": "I bought a laptop in order 49870 and never got the points for it. marko@example.com", "expected": ["add_missing_points"] },
+    { "id": "l4", "text": "Can I give 1000 of my points to my sister? Mine: ana.petrova@example.com, hers: elena.petrova@example.com", "expected": ["transfer_loyalty_points"] },
+    { "id": "l5", "text": "What do I need to reach gold status? ana.petrova@example.com", "expected": ["get_loyalty_tier"] },
+    { "id": "l6", "text": "Please stop sending me the loyalty newsletters. ana.petrova@example.com", "expected": ["unsubscribe_member_emails"] }
+  ]
+}
